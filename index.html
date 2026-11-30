@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#06150f">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<script src="data.js"></script>
+<title>دیوانِ سخن – احمد شاہد</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf7ec;--card:#ffffff;--text:#2b2210;--muted:#6b5a33;--gold:#8a6414;--gold2:#c9972c;--line:#e6d9b5;--chip:#f1e7c8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0b0b;--card:#161410;--text:#f4ead0;--muted:#b9a878;--gold:#e8c45a;--gold2:#c9972c;--line:#3a2f12;--chip:#201a0c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b0b0b;--card:#161410;--text:#f4ead0;--muted:#b9a878;--gold:#e8c45a;--gold2:#c9972c;--line:#3a2f12;--chip:#201a0c;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Noto Nastaliq Urdu','Jameel Noori Nastaleeq',serif;line-height:2.2}
+header{text-align:center;padding:28px 16px 12px;border-bottom:1px solid var(--line)}
+h1{margin:0;font-size:30px;color:var(--gold);line-height:2}
+.sub{color:var(--muted);font-size:15px;line-height:1.9}
+nav{display:flex;gap:8px;overflow-x:auto;padding:14px 12px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+button{font-family:inherit;cursor:pointer}
+.chip{flex:none;min-height:44px;padding:4px 18px;border:1px solid var(--line);background:var(--chip);color:var(--text);border-radius:22px;font-size:16px;line-height:1.8}
+.chip[aria-pressed="true"]{background:var(--gold2);color:#1a1405;border-color:var(--gold2);font-weight:700}
+main{max-width:640px;margin:0 auto;padding:6px 14px 40px}
+.today{border:2px solid var(--gold2);border-radius:16px;padding:14px 18px;margin:8px 0 18px;text-align:center;background:var(--card)}
+.today small{color:var(--gold);font-size:14px}
+.verse{font-size:22px;line-height:2.4;margin:4px 0;white-space:pre-line}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin:12px 0;text-align:center}
+.card .verse{font-size:21px}
+.row{display:flex;justify-content:center;gap:10px;margin-top:6px}
+.act{min-height:44px;min-width:44px;padding:2px 16px;border:1px solid var(--line);background:transparent;color:var(--gold);border-radius:12px;font-size:15px;line-height:1.8}
+.empty{text-align:center;color:var(--muted);padding:30px 0}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:10px 0 30px}
+.stylname{font-family:'Amiri','Noto Naskh Arabic',serif;font-size:34px;line-height:1.8;color:var(--gold);margin-top:2px}
+.contact{display:inline-block;margin-top:6px;min-height:44px;padding:2px 20px;border:1px solid var(--gold2);border-radius:22px;color:var(--gold);text-decoration:none;font-size:16px;line-height:2.4}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--gold2);color:#1a1405;padding:4px 18px;border-radius:20px;font-size:15px;opacity:0;transition:opacity .25s;pointer-events:none}
+#toast.on{opacity:1}
+
+:root{--bg:#f2f8f3;--card:#ffffff;--text:#12291d;--muted:#4c6b59;--gold:#1d7a4f;--gold2:#2e9e6a;--line:#cfe3d6;--chip:#e2f0e6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#06150f;--card:#0d2418;--text:#eaf4ec;--muted:#9cc2ab;--gold:#e2c36b;--gold2:#2e9e6a;--line:#1f4a35;--chip:#0f2f20}}
+:root[data-theme="dark"]{--bg:#06150f;--card:#0d2418;--text:#eaf4ec;--muted:#9cc2ab;--gold:#e2c36b;--gold2:#2e9e6a;--line:#1f4a35;--chip:#0f2f20}
+</style>
+</head>
+<body>
+<header>
+<img src="icon-192.png" alt="" style="width:96px;height:96px;border-radius:50%;display:block;margin:0 auto 6px"><h1>دیوانِ سخن</h1>
+<div class="sub">شہزادۂ سخن — احمد شاہد</div>
+<div class="stylname">🥀 احمد شاہد 🍂</div>
+<a class="contact" href="tel:03073654395">رابطہ: <span dir="ltr">0307 3654 395</span></a>
+</header>
+<nav id="cats" aria-label="زمرے"></nav>
+<main>
+<div class="today"><small>آج کا شعر</small><div class="verse" id="today"></div><div class="row"><button class="act" id="shuffle">نیا شعر</button></div></div>
+<div id="list"></div>
+</main>
+<footer>© احمد شاہد · <span dir="ltr">0307 3654 395</span></footer>
+<div id="toast" role="status"></div>
+<script>
+var DATA=BOOK.poems,VOICES=BOOK.voices,VOICE="آواز میں";
+var ALL="سب",FAV="پسندیدہ",cur=ALL,favs=[];
+try{favs=JSON.parse(localStorage.getItem("pu_favs")||"[]")}catch(e){favs=[]}
+function save(){try{localStorage.setItem("pu_favs",JSON.stringify(favs))}catch(e){}}
+function all(){var a=[];Object.keys(DATA).forEach(function(k){DATA[k].forEach(function(v){a.push(v)})});return a}
+function toast(t){var el=document.getElementById("toast");el.textContent=t;el.className="on";setTimeout(function(){el.className=""},1400)}
+function copy(t){
+  function fb(){var x=document.createElement("textarea");x.value=t;document.body.appendChild(x);x.select();try{document.execCommand("copy");toast("کاپی ہو گیا")}catch(e){toast("کاپی نہ ہو سکا")}document.body.removeChild(x)}
+  try{navigator.clipboard.writeText(t).then(function(){toast("کاپی ہو گیا")},fb)}catch(e){fb()}
+}
+function shuffle(){var a=all();var t=a[Math.floor(Math.random()*a.length)],el=document.getElementById("today");el.textContent=t;el.dir=/^[A-Za-z]/.test(t)?"ltr":"rtl"}
+function items(){return cur===ALL?all():cur===FAV?favs.slice():DATA[cur]}
+function render(){
+  var nav=document.getElementById("cats");nav.innerHTML="";
+  [ALL,VOICE].concat(Object.keys(DATA),[FAV]).forEach(function(c){
+    var b=document.createElement("button");b.className="chip";b.textContent=c;b.setAttribute("aria-pressed",c===cur);
+    b.onclick=function(){cur=c;render()};nav.appendChild(b)});
+  var list=document.getElementById("list");list.innerHTML="";
+  if(cur===VOICE){
+    VOICES.forEach(function(v){
+      var c=document.createElement("div");c.className="card";
+      var h=document.createElement("div");h.className="verse";h.textContent=v.t;c.appendChild(h);
+      var au=document.createElement("audio");au.controls=true;au.preload="none";au.src=v.u;au.style.width="100%";c.appendChild(au);
+      var by=document.createElement("div");by.className="sub";by.textContent="آواز: احمد شاہد";c.appendChild(by);
+      list.appendChild(c)});
+    return}
+  var arr=items();
+  if(!arr.length){var e=document.createElement("div");e.className="empty";e.textContent="ابھی کوئی پسندیدہ شعر نہیں۔";list.appendChild(e);return}
+  arr.forEach(function(v){
+    var c=document.createElement("div");c.className="card";
+    var p=document.createElement("div");p.className="verse";p.textContent=v;if(/^[A-Za-z]/.test(v)){p.dir="ltr";p.style.fontFamily="Georgia,serif"}c.appendChild(p);
+    var r=document.createElement("div");r.className="row";
+    var cp=document.createElement("button");cp.className="act";cp.textContent="کاپی";cp.onclick=function(){copy(v+"\n— 🥀 احمد شاہد 🍂 | 0307 3654 395")};
+    var f=document.createElement("button");f.className="act";var on=favs.indexOf(v)>-1;f.textContent=on?"پسندیدہ ہٹائیں":"پسند کریں";
+    f.onclick=function(){var i=favs.indexOf(v);if(i>-1)favs.splice(i,1);else favs.push(v);save();render()};
+    r.appendChild(cp);r.appendChild(f);c.appendChild(r);list.appendChild(c)});
+}
+document.getElementById("shuffle").onclick=shuffle;
+shuffle();render();
+if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
+</script>
+</body>
+</html>
