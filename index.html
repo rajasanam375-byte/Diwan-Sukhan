@@ -1,7 +1,8 @@
 <!doctype html>
-<html lang="ur" dir="rtl">
+<html lang="ur" dir="rtl" translate="no">
 <head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#06150f">
@@ -59,7 +60,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:10px 0 30px}
 <footer>© احمد شاہد · <span dir="ltr">0307 3654 395</span></footer>
 <div id="toast" role="status"></div>
 <script>
-var DATA=BOOK.poems,VOICES=BOOK.voices,VOICE="آواز میں";
+var DATA=BOOK.poems,VOICES=BOOK.voices,VOICE="آواز میں",ABOUT="کتاب کے بارے میں",ABOUT_TEXT="خوش آمدید! 🌹\n\nیہ کتاب علم، ادب، خوبصورت الفاظ، شاعری اور احساسات کا ایک منفرد مجموعہ ہے۔ اس کا مقصد قارئین تک دل کو چھو لینے والے خیالات، خوبصورت اشعار اور بہترین تحریریں پہنچانا ہے۔\n\nیہاں آپ کو ایسی شاعری اور تحریریں پڑھنے اور سننے کو ملیں گی جو دل کے جذبات کی ترجمانی کرتی ہیں اور زندگی کے مختلف احساسات کو الفاظ کا روپ دیتی ہیں۔\n\nہماری کوشش ہے کہ آپ کو ایک ایسا خوبصورت پلیٹ فارم فراہم کیا جائے جہاں آپ اپنی پسندیدہ شاعری سے لطف اندوز ہو سکیں، نئی تخلیقات دریافت کر سکیں اور ادب سے اپنا تعلق مزید مضبوط بنا سکیں۔\n\nآپ کی محبت، حوصلہ افزائی اور دعائیں ہمارے لیے قیمتی سرمایہ ہیں۔\n\nخیر اندیش،\nاحمد شاہد";
 var ALL="سب",FAV="پسندیدہ",cur=ALL,favs=[];
 try{favs=JSON.parse(localStorage.getItem("pu_favs")||"[]")}catch(e){favs=[]}
 function save(){try{localStorage.setItem("pu_favs",JSON.stringify(favs))}catch(e){}}
@@ -73,7 +74,7 @@ function shuffle(){var a=all();var t=a[Math.floor(Math.random()*a.length)],el=do
 function items(){return cur===ALL?all():cur===FAV?favs.slice():DATA[cur]}
 function render(){
   var nav=document.getElementById("cats");nav.innerHTML="";
-  [ALL,VOICE].concat(Object.keys(DATA),[FAV]).forEach(function(c){
+  [ALL,VOICE,ABOUT].concat(Object.keys(DATA),[FAV]).forEach(function(c){
     var b=document.createElement("button");b.className="chip";b.textContent=c;b.setAttribute("aria-pressed",c===cur);
     b.onclick=function(){cur=c;render()};nav.appendChild(b)});
   var list=document.getElementById("list");list.innerHTML="";
@@ -84,6 +85,13 @@ function render(){
       var au=document.createElement("audio");au.controls=true;au.preload="none";au.src=v.u;au.style.width="100%";c.appendChild(au);
       var by=document.createElement("div");by.className="sub";by.textContent="آواز: احمد شاہد";c.appendChild(by);
       list.appendChild(c)});
+    return}
+  if(cur===ABOUT){
+    var ac=document.createElement("div");ac.className="card";
+    var ap=document.createElement("div");ap.className="verse";ap.style.fontSize="19px";ap.style.lineHeight="2.6";ap.textContent=ABOUT_TEXT;ac.appendChild(ap);
+    var ar=document.createElement("div");ar.className="row";
+    var acp=document.createElement("button");acp.className="act";acp.textContent="کاپی";acp.onclick=function(){copy(ABOUT_TEXT)};
+    ar.appendChild(acp);ac.appendChild(ar);list.appendChild(ac);
     return}
   var arr=items();
   if(!arr.length){var e=document.createElement("div");e.className="empty";e.textContent="ابھی کوئی پسندیدہ شعر نہیں۔";list.appendChild(e);return}
