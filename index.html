@@ -1,112 +1,49 @@
 <!doctype html>
-<html lang="ur" dir="rtl" translate="no">
+<html lang="ur" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="google" content="notranslate">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#06150f">
-<link rel="apple-touch-icon" href="icon-192.png">
-<link rel="icon" href="icon-192.png">
-<script src="data.js"></script>
-<title>دیوانِ سخن – احمد شاہد</title>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071b14"><meta name="description" content="دیوانِ سخن — احمد شاہد کی شاعری، غزلیں اور اپنی آواز میں کلام">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="https://raw.githubusercontent.com/rajasanam375-byte/Diwan-Sukhan/main/icon-192.png">
+<title>دیوانِ سخن | احمد شاہد</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://raw.githubusercontent.com/rajasanam375-byte/Diwan-Sukhan/main/data.js"></script>
 <style>
-:root{--bg:#fbf7ec;--card:#ffffff;--text:#2b2210;--muted:#6b5a33;--gold:#8a6414;--gold2:#c9972c;--line:#e6d9b5;--chip:#f1e7c8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0b0b;--card:#161410;--text:#f4ead0;--muted:#b9a878;--gold:#e8c45a;--gold2:#c9972c;--line:#3a2f12;--chip:#201a0c;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0b0b0b;--card:#161410;--text:#f4ead0;--muted:#b9a878;--gold:#e8c45a;--gold2:#c9972c;--line:#3a2f12;--chip:#201a0c;color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:'Noto Nastaliq Urdu','Jameel Noori Nastaleeq',serif;line-height:2.2}
-header{text-align:center;padding:28px 16px 12px;border-bottom:1px solid var(--line)}
-h1{margin:0;font-size:30px;color:var(--gold);line-height:2}
-.sub{color:var(--muted);font-size:15px;line-height:1.9}
-nav{display:flex;gap:8px;overflow-x:auto;padding:14px 12px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
-button{font-family:inherit;cursor:pointer}
-.chip{flex:none;min-height:44px;padding:4px 18px;border:1px solid var(--line);background:var(--chip);color:var(--text);border-radius:22px;font-size:16px;line-height:1.8}
-.chip[aria-pressed="true"]{background:var(--gold2);color:#1a1405;border-color:var(--gold2);font-weight:700}
-main{max-width:640px;margin:0 auto;padding:6px 14px 40px}
-.today{border:2px solid var(--gold2);border-radius:16px;padding:14px 18px;margin:8px 0 18px;text-align:center;background:var(--card)}
-.today small{color:var(--gold);font-size:14px}
-.verse{font-size:22px;line-height:2.4;margin:4px 0;white-space:pre-line}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin:12px 0;text-align:center}
-.card .verse{font-size:21px}
-.row{display:flex;justify-content:center;gap:10px;margin-top:6px}
-.act{min-height:44px;min-width:44px;padding:2px 16px;border:1px solid var(--line);background:transparent;color:var(--gold);border-radius:12px;font-size:15px;line-height:1.8}
-.empty{text-align:center;color:var(--muted);padding:30px 0}
-footer{text-align:center;color:var(--muted);font-size:14px;padding:10px 0 30px}
-.stylname{font-family:'Amiri','Noto Naskh Arabic',serif;font-size:34px;line-height:1.8;color:var(--gold);margin-top:2px}
-.contact{display:inline-block;margin-top:6px;min-height:44px;padding:2px 20px;border:1px solid var(--gold2);border-radius:22px;color:var(--gold);text-decoration:none;font-size:16px;line-height:2.4}
-#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--gold2);color:#1a1405;padding:4px 18px;border-radius:20px;font-size:15px;opacity:0;transition:opacity .25s;pointer-events:none}
-#toast.on{opacity:1}
-
-:root{--bg:#f2f8f3;--card:#ffffff;--text:#12291d;--muted:#4c6b59;--gold:#1d7a4f;--gold2:#2e9e6a;--line:#cfe3d6;--chip:#e2f0e6}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#06150f;--card:#0d2418;--text:#eaf4ec;--muted:#9cc2ab;--gold:#e2c36b;--gold2:#2e9e6a;--line:#1f4a35;--chip:#0f2f20}}
-:root[data-theme="dark"]{--bg:#06150f;--card:#0d2418;--text:#eaf4ec;--muted:#9cc2ab;--gold:#e2c36b;--gold2:#2e9e6a;--line:#1f4a35;--chip:#0f2f20}
-</style>
-</head>
-<body>
-<header>
-<img src="icon-192.png" alt="" style="width:96px;height:96px;border-radius:50%;display:block;margin:0 auto 6px"><h1>دیوانِ سخن</h1>
-<div class="sub">شہزادۂ سخن — احمد شاہد</div>
-<div class="stylname">🥀 احمد شاہد 🍂</div>
-<a class="contact" href="tel:03073654395">رابطہ: <span dir="ltr">0307 3654 395</span></a>
-</header>
-<nav id="cats" aria-label="زمرے"></nav>
-<main>
-<div class="today"><small>آج کا شعر</small><div class="verse" id="today"></div><div class="row"><button class="act" id="shuffle">نیا شعر</button></div></div>
-<div id="list"></div>
-</main>
-<footer>© احمد شاہد · <span dir="ltr">0307 3654 395</span></footer>
-<div id="toast" role="status"></div>
+:root{--bg:#071b14;--panel:#0d281d;--panel2:#102f22;--line:#24543d;--gold:#e6c979;--gold2:#caa653;--mint:#b8d7c3;--white:#f5f5eb;--muted:#a7c1ae;--shadow:0 18px 50px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#1b4b34 0,transparent 45%),var(--bg);color:var(--white);font-family:'Noto Nastaliq Urdu',serif;line-height:2.15}button,input,textarea{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.wrap{width:min(1100px,100% - 28px);margin:auto}
+.topline{height:4px;background:linear-gradient(90deg,transparent,var(--gold),#3e9c70,var(--gold),transparent)}header{text-align:center;padding:32px 16px 24px;position:relative;overflow:hidden;border-bottom:1px solid #caa65325}.seal{width:92px;height:92px;border-radius:50%;object-fit:cover;border:2px solid var(--gold2);box-shadow:0 0 0 6px #d8b65a12,0 12px 35px #0008}.eyebrow{color:var(--mint);font-size:13px;letter-spacing:1px;margin-top:9px}.brand{font-family:'Amiri',serif;color:var(--gold);font-size:clamp(40px,8vw,68px);line-height:1.5;margin:3px 0 0;text-shadow:0 5px 25px #d3a94330}.tag{font-size:15px;color:var(--muted);margin-top:-4px}.author{font-size:clamp(22px,5vw,31px);color:var(--gold);margin:7px 0}.contact{display:inline-flex;gap:9px;align-items:center;border:1px solid #b9964b88;border-radius:30px;padding:5px 20px;color:var(--gold);font-size:14px;margin-top:8px}.hero-note{color:#c8d8c9;font-size:14px;margin:18px auto 0;max-width:520px}
+.toolbar{position:sticky;top:0;z-index:10;background:#071b14eF;backdrop-filter:blur(14px);border-bottom:1px solid #24543d;padding:10px 0}.tools{display:flex;gap:9px;align-items:center}.search{flex:1;min-width:0;background:#102d20;border:1px solid var(--line);border-radius:28px;color:white;padding:7px 17px;outline:none}.search:focus{border-color:var(--gold2)}.toolbtn,.chip,.action{border:1px solid var(--line);background:#102d20;color:var(--mint);border-radius:24px;padding:5px 15px;white-space:nowrap}.toolbtn{font-size:14px}.cats{display:flex;gap:8px;overflow:auto;padding:12px 0 3px;scrollbar-width:thin}.chip{flex:none;font-size:14px}.chip.active{background:linear-gradient(135deg,#d9b75f,#a98232);color:#142318;border-color:var(--gold);font-weight:700}
+main{padding:22px 0 55px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 0 12px}.section-head h2{font-size:20px;color:var(--gold);font-weight:500;margin:0}.subtle{font-size:12px;color:var(--muted)}.featured{position:relative;text-align:center;padding:24px 20px 20px;border:1px solid var(--gold2);border-radius:22px;background:linear-gradient(145deg,#153a29,#0b2419);box-shadow:var(--shadow);overflow:hidden}.featured:before{content:'❧';position:absolute;top:-18px;right:14px;color:#d9b75f22;font-size:100px}.kicker{font-size:13px;color:var(--gold);margin-bottom:6px}.featured .poem{font-size:clamp(21px,4.6vw,29px)}.poem{white-space:pre-line;line-height:2.35;color:#f3f3e9;font-size:21px}.feature-actions{display:flex;justify-content:center;gap:9px;margin-top:15px}.action{font-size:13px;padding:3px 15px}.action.gold{background:#d9b75f;color:#152318;border-color:#d9b75f}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.card{background:linear-gradient(145deg,#102e21,#0b241a);border:1px solid #28583f;border-radius:18px;padding:17px 17px 13px;box-shadow:0 9px 24px #0002}.card .poem{font-size:18px}.card-top{display:flex;justify-content:space-between;align-items:center;color:var(--gold);font-size:12px;margin-bottom:7px}.card-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.card-actions .action{font-size:12px}.voice-card{display:flex;flex-direction:column;gap:7px}.voice-title{color:var(--gold);font-size:19px}.voice-card audio{width:100%;height:40px}.voice-meta{font-size:12px;color:var(--muted)}.empty{text-align:center;color:var(--muted);padding:40px 10px}.about{background:#102d20;border:1px solid var(--line);border-radius:20px;padding:22px;white-space:pre-line;color:#e6eee5}.hidden{display:none!important}footer{text-align:center;border-top:1px solid #24543d;padding:26px 12px 40px;color:var(--muted);font-size:13px}.footer-brand{font-family:'Amiri';font-size:25px;color:var(--gold)}
+.modal{position:fixed;inset:0;background:#000b;z-index:30;display:none;align-items:center;justify-content:center;padding:16px}.modal.show{display:flex}.dialog{width:min(620px,100%);max-height:90vh;overflow:auto;background:#0d281d;border:1px solid var(--gold2);border-radius:20px;padding:20px;box-shadow:var(--shadow)}.dialog h3{color:var(--gold);margin:0 0 12px}.field{display:block;width:100%;margin:9px 0;background:#071b14;border:1px solid var(--line);border-radius:12px;color:white;padding:9px 12px;outline:none}.dialog textarea{min-height:130px}.notice{font-size:12px;color:var(--muted);line-height:2}.dialog-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--gold);color:#142318;border-radius:30px;padding:5px 18px;z-index:40;opacity:0;transition:.2s;pointer-events:none}.toast.on{opacity:1}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.wrap{width:min(100% - 22px,600px)}header{padding-top:25px}.tools .toolbtn{padding:5px 10px}.card .poem{font-size:19px}.featured{padding:19px 15px}}
+</style></head>
+<body><div class="topline"></div>
+<header><img class="seal" src="https://raw.githubusercontent.com/rajasanam375-byte/Diwan-Sukhan/main/icon-192.png" alt="دیوان سخن نشان"><div class="eyebrow">ایک ادبی سفر • احساس سے لفظ تک</div><h1 class="brand">دیوانِ سخن</h1><div class="tag">شہزادۂ سخن — احمد شاہد</div><div class="author">🥀 احمد شاہد 🍂</div><a class="contact" href="tel:03073654395">✆ رابطہ: <span dir="ltr">0307 3654 395</span></a><p class="hero-note">لفظوں میں احساس، آواز میں زندگی، اور ہر شعر میں دل کی ایک کہانی۔</p></header>
+<div class="toolbar"><div class="wrap"><div class="tools"><input id="search" class="search" placeholder="اپنی پسند کا شعر تلاش کریں…" aria-label="شاعری تلاش کریں"><button class="toolbtn" id="randomBtn">نیا شعر</button><button class="toolbtn" id="adminBtn">انتظام</button></div><div class="cats" id="cats"></div></div></div>
+<main class="wrap"><section id="featuredSection"><div class="section-head"><h2>آج کا منتخب شعر</h2><span class="subtle">ہر روز ایک نیا احساس</span></div><div class="featured"><div class="kicker">آج کا شعر</div><div id="today" class="poem"></div><div class="feature-actions"><button class="action gold" id="todayCopy">کاپی کریں</button><button class="action" id="todayShare">شیئر کریں</button></div></div></section>
+<section id="poemsSection"><div class="section-head"><h2 id="listTitle">منتخب کلام</h2><span class="subtle" id="count"></span></div><div class="grid" id="poems"></div></section>
+<section id="voicesSection" class="hidden"><div class="section-head"><h2>احمد شاہد کی آواز میں</h2><span class="subtle">سنیں اور محفوظ کریں</span></div><div class="grid" id="voices"></div></section>
+<section id="aboutSection" class="hidden"><div class="section-head"><h2>کتاب کے بارے میں</h2></div><div class="about">خوش آمدید! 🌹\n\nدیوانِ سخن علم، ادب، خوبصورت الفاظ، شاعری اور احساسات کا ایک منفرد مجموعہ ہے۔ یہاں آپ کو دل کو چھو لینے والے اشعار، غزلیں اور احمد شاہد کی اپنی آواز میں کلام سننے کو ملے گا۔\n\nآپ کی محبت، حوصلہ افزائی اور دعائیں ہمارے لیے قیمتی سرمایہ ہیں۔\n\nخیر اندیش،\nاحمد شاہد</div></section>
+</main><footer><div class="footer-brand">دیوانِ سخن</div><div>تمام حقوق محفوظ ہیں © احمد شاہد</div><div dir="ltr">0307 3654 395</div></footer>
+<div class="modal" id="adminModal"><div class="dialog"><h3>شاعری کا انتظام</h3><p class="notice">یہ ابتدائی انتظامی سہولت اس موبائل/براؤزر میں تبدیلیاں محفوظ کرتی ہے۔ سب قارئین کے لیے ویب سائٹ اپ ڈیٹ کرنے کے لیے نیچے سے نئی data.js فائل برآمد کریں اور GitHub پر پرانی فائل کی جگہ اپ لوڈ کریں۔</p><label>شاعری کا زمرہ</label><input id="newCat" class="field" placeholder="مثلاً نئی غزلیں"><label>شاعری / کلام</label><textarea id="newPoem" class="field" placeholder="یہاں اپنا مکمل کلام لکھیں"></textarea><label>آڈیو کا عنوان (اختیاری)</label><input id="voiceTitle" class="field" placeholder="آڈیو کا نام"><label>آڈیو کا براہِ راست لنک (اختیاری)</label><input id="voiceUrl" class="field" placeholder="https://..."><div class="dialog-actions"><button class="action gold" id="addBtn">شامل کریں</button><button class="action" id="exportBtn">مکمل کتاب برآمد کریں</button><button class="action" id="closeAdmin">بند کریں</button></div><p class="notice">اہم: کسی کو اپنا GitHub پاس ورڈ یا ذاتی رسائی ٹوکن نہ دیں۔</p></div></div><div class="toast" id="toast"></div>
 <script>
-var DATA=BOOK.poems,VOICES=BOOK.voices,VOICE="آواز میں",ABOUT="کتاب کے بارے میں",ABOUT_TEXT="خوش آمدید! 🌹\n\nیہ کتاب علم، ادب، خوبصورت الفاظ، شاعری اور احساسات کا ایک منفرد مجموعہ ہے۔ اس کا مقصد قارئین تک دل کو چھو لینے والے خیالات، خوبصورت اشعار اور بہترین تحریریں پہنچانا ہے۔\n\nیہاں آپ کو ایسی شاعری اور تحریریں پڑھنے اور سننے کو ملیں گی جو دل کے جذبات کی ترجمانی کرتی ہیں اور زندگی کے مختلف احساسات کو الفاظ کا روپ دیتی ہیں۔\n\nہماری کوشش ہے کہ آپ کو ایک ایسا خوبصورت پلیٹ فارم فراہم کیا جائے جہاں آپ اپنی پسندیدہ شاعری سے لطف اندوز ہو سکیں، نئی تخلیقات دریافت کر سکیں اور ادب سے اپنا تعلق مزید مضبوط بنا سکیں۔\n\nآپ کی محبت، حوصلہ افزائی اور دعائیں ہمارے لیے قیمتی سرمایہ ہیں۔\n\nخیر اندیش،\nاحمد شاہد";
-var ALL="سب",FAV="پسندیدہ",cur=ALL,favs=[];
-try{favs=JSON.parse(localStorage.getItem("pu_favs")||"[]")}catch(e){favs=[]}
-function save(){try{localStorage.setItem("pu_favs",JSON.stringify(favs))}catch(e){}}
-function all(){var a=[];Object.keys(DATA).forEach(function(k){DATA[k].forEach(function(v){a.push(v)})});return a}
-function toast(t){var el=document.getElementById("toast");el.textContent=t;el.className="on";setTimeout(function(){el.className=""},1400)}
-function copy(t){
-  function fb(){var x=document.createElement("textarea");x.value=t;document.body.appendChild(x);x.select();try{document.execCommand("copy");toast("کاپی ہو گیا")}catch(e){toast("کاپی نہ ہو سکا")}document.body.removeChild(x)}
-  try{navigator.clipboard.writeText(t).then(function(){toast("کاپی ہو گیا")},fb)}catch(e){fb()}
-}
-function shuffle(){var a=all();var t=a[Math.floor(Math.random()*a.length)],el=document.getElementById("today");el.textContent=t;el.dir=/^[A-Za-z]/.test(t)?"ltr":"rtl"}
-function items(){return cur===ALL?all():cur===FAV?favs.slice():DATA[cur]}
-function render(){
-  var nav=document.getElementById("cats");nav.innerHTML="";
-  [ALL,VOICE,ABOUT].concat(Object.keys(DATA),[FAV]).forEach(function(c){
-    var b=document.createElement("button");b.className="chip";b.textContent=c;b.setAttribute("aria-pressed",c===cur);
-    b.onclick=function(){cur=c;render()};nav.appendChild(b)});
-  var list=document.getElementById("list");list.innerHTML="";
-  if(cur===VOICE){
-    VOICES.forEach(function(v){
-      var c=document.createElement("div");c.className="card";
-      var h=document.createElement("div");h.className="verse";h.textContent=v.t;c.appendChild(h);
-      var au=document.createElement("audio");au.controls=true;au.preload="none";au.src=v.u;au.style.width="100%";c.appendChild(au);
-      var by=document.createElement("div");by.className="sub";by.textContent="آواز: احمد شاہد";c.appendChild(by);
-      list.appendChild(c)});
-    return}
-  if(cur===ABOUT){
-    var ac=document.createElement("div");ac.className="card";
-    var ap=document.createElement("div");ap.className="verse";ap.style.fontSize="19px";ap.style.lineHeight="2.6";ap.textContent=ABOUT_TEXT;ac.appendChild(ap);
-    var ar=document.createElement("div");ar.className="row";
-    var acp=document.createElement("button");acp.className="act";acp.textContent="کاپی";acp.onclick=function(){copy(ABOUT_TEXT)};
-    ar.appendChild(acp);ac.appendChild(ar);list.appendChild(ac);
-    return}
-  var arr=items();
-  if(!arr.length){var e=document.createElement("div");e.className="empty";e.textContent="ابھی کوئی پسندیدہ شعر نہیں۔";list.appendChild(e);return}
-  arr.forEach(function(v){
-    var c=document.createElement("div");c.className="card";
-    var p=document.createElement("div");p.className="verse";p.textContent=v;if(/^[A-Za-z]/.test(v)){p.dir="ltr";p.style.fontFamily="Georgia,serif"}c.appendChild(p);
-    var r=document.createElement("div");r.className="row";
-    var cp=document.createElement("button");cp.className="act";cp.textContent="کاپی";cp.onclick=function(){copy(v+"\n— 🥀 احمد شاہد 🍂 | 0307 3654 395")};
-    var f=document.createElement("button");f.className="act";var on=favs.indexOf(v)>-1;f.textContent=on?"پسندیدہ ہٹائیں":"پسند کریں";
-    f.onclick=function(){var i=favs.indexOf(v);if(i>-1)favs.splice(i,1);else favs.push(v);save();render()};
-    r.appendChild(cp);r.appendChild(f);c.appendChild(r);list.appendChild(c)});
-}
-document.getElementById("shuffle").onclick=shuffle;
-shuffle();render();
-if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
-</script>
-</body>
-</html>
+(function(){
+const RAW='https://raw.githubusercontent.com/rajasanam375-byte/Diwan-Sukhan/main/';
+let base=window.BOOK||{poems:{},voices:[]};
+let saved=null;try{saved=JSON.parse(localStorage.getItem('diwan_custom_book')||'null')}catch(e){}
+let book=saved||JSON.parse(JSON.stringify(base));let current='سب';let favs=[];try{favs=JSON.parse(localStorage.getItem('diwan_favs')||'[]')}catch(e){}
+const $=id=>document.getElementById(id);const all=()=>Object.entries(book.poems||{}).flatMap(([cat,arr])=>arr.map(text=>({cat,text})));
+function toast(t){$('toast').textContent=t;$('toast').classList.add('on');setTimeout(()=>$('toast').classList.remove('on'),1700)}
+function saveLocal(){try{localStorage.setItem('diwan_custom_book',JSON.stringify(book))}catch(e){toast('محفوظ کرنے میں مسئلہ ہوا')}}
+function copy(t){if(navigator.clipboard?.writeText)navigator.clipboard.writeText(t).then(()=>toast('کاپی ہو گیا')).catch(()=>toast('کاپی نہ ہو سکا'));else toast('کاپی کی سہولت دستیاب نہیں')}
+function share(t){if(navigator.share)navigator.share({title:'دیوانِ سخن — احمد شاہد',text:t}).catch(()=>{});else copy(t)}
+function chooseToday(){let a=all();$('today').textContent=a.length?a[Math.floor(Math.random()*a.length)].text:'خوش آمدید دیوانِ سخن میں';}
+function renderCats(){let names=['سب','آواز میں','پسندیدہ','کتاب کے بارے میں',...Object.keys(book.poems||{})];$('cats').innerHTML='';[...new Set(names)].forEach(n=>{let b=document.createElement('button');b.className='chip'+(n===current?' active':'');b.textContent=n;b.onclick=()=>{current=n;render()};$('cats').appendChild(b)})}
+function render(){renderCats();let q=$('search').value.trim().toLowerCase();$('poemsSection').classList.toggle('hidden',current==='آواز میں'||current==='کتاب کے بارے میں');$('voicesSection').classList.toggle('hidden',current!=='آواز میں');$('aboutSection').classList.toggle('hidden',current!=='کتاب کے بارے میں');$('featuredSection').classList.toggle('hidden',current==='آواز میں'||current==='کتاب کے بارے میں');if(current==='آواز میں'){renderVoices(q);return}if(current==='کتاب کے بارے میں')return;let arr=all().filter(x=>(current==='سب'||(current==='پسندیدہ'?favs.includes(x.text):x.cat===current))&&(!q||(x.text+' '+x.cat).toLowerCase().includes(q)));$('listTitle').textContent=current==='سب'?'تمام شاعری':current;$('count').textContent=arr.length+' کلام';$('poems').innerHTML='';if(!arr.length){$('poems').innerHTML='<div class="empty">اس تلاش میں کوئی شعر نہیں ملا۔</div>';return}arr.forEach((x,i)=>{let c=document.createElement('article');c.className='card';let top=document.createElement('div');top.className='card-top';top.innerHTML='<span></span><span>دیوانِ سخن</span>';top.firstChild.textContent=x.cat;let p=document.createElement('div');p.className='poem';p.textContent=x.text;let acts=document.createElement('div');acts.className='card-actions';let cp=document.createElement('button');cp.className='action';cp.textContent='کاپی';cp.onclick=()=>copy(x.text+'\n— احمد شاہد');let sh=document.createElement('button');sh.className='action';sh.textContent='شیئر';sh.onclick=()=>share(x.text+'\n— احمد شاہد');let fav=document.createElement('button');fav.className='action';fav.textContent=favs.includes(x.text)?'پسندیدہ ★':'پسند کریں ☆';fav.onclick=()=>{favs=favs.includes(x.text)?favs.filter(v=>v!==x.text):[...favs,x.text];localStorage.setItem('diwan_favs',JSON.stringify(favs));render()};acts.append(cp,sh,fav);c.append(top,p,acts);$('poems').append(c)})}
+function renderVoices(q){$('voices').innerHTML='';let vs=(book.voices||[]).filter(v=>(v.t||'').toLowerCase().includes(q));if(!vs.length){$('voices').innerHTML='<div class="empty">کوئی آڈیو نہیں ملی۔</div>';return}vs.forEach(v=>{let c=document.createElement('article');c.className='card voice-card';let t=document.createElement('div');t.className='voice-title';t.textContent=v.t;let a=document.createElement('audio');a.controls=true;a.preload='none';a.src=/^https?:/i.test(v.u)?v.u:RAW+encodeURIComponent(v.u).replace(/%2F/g,'/');let m=document.createElement('div');m.className='voice-meta';m.textContent='آواز: احمد شاہد';let d=document.createElement('a');d.className='action';d.textContent='آڈیو ڈاؤن لوڈ';d.href=a.src;d.download='';d.target='_blank';c.append(t,a,m,d);$('voices').append(c)})}
+$('search').addEventListener('input',render);$('randomBtn').onclick=chooseToday;$('todayCopy').onclick=() =>copy($('today').textContent+'\n— احمد شاہد');$('todayShare').onclick=()=>share($('today').textContent+'\n— احمد شاہد');$('adminBtn').onclick=()=>$('adminModal').classList.add('show');$('closeAdmin').onclick=()=>$('adminModal').classList.remove('show');$('adminModal').addEventListener('click',e=>{if(e.target===$('adminModal'))$('adminModal').classList.remove('show')});
+$('addBtn').onclick=()=>{let cat=$('newCat').value.trim()||'نیا کلام',poem=$('newPoem').value.trim(),vt=$('voiceTitle').value.trim(),vu=$('voiceUrl').value.trim();if(!poem&&!vt){toast('پہلے شاعری یا آڈیو کی تفصیل لکھیں');return}if(poem){book.poems[cat]=book.poems[cat]||[];book.poems[cat].unshift(poem)}if(vt&&vu)book.voices.unshift({t:vt,u:vu});saveLocal();$('newPoem').value='';$('voiceTitle').value='';$('voiceUrl').value='';current=poem?cat:'آواز میں';render();toast('اس موبائل میں محفوظ ہو گیا')};
+$('exportBtn').onclick=()=>{let blob=new Blob(['window.BOOK='+JSON.stringify(book,null,2)+';'],'text/javascript;charset=utf-8');let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='data.js';a.click();URL.revokeObjectURL(a.href);toast('کتاب کی فائل تیار ہو گئی')};
+chooseToday();render();
+})();
+</script></body></html>
